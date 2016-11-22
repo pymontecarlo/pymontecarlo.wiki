@@ -1,0 +1,3 @@
+The file format, XML for options and HDF5 for results, is confusing. I propose to only used HDF5 and save the options either as attribute or in special datasets. I also propose to create the extension `.mcoptions` instead of `.h5`.
+
+Using HDF5 file, you don't have separate option file and result file. You have one file with option and possibly result in it. Also you can add analysis, i.e., different analysis of the simulation results without redoing the simulations.
