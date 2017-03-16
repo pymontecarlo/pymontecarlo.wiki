@@ -2,46 +2,52 @@
 
 1. *pyMonteCarlo* requires Python 3.5. You can also install the newest 3.6 version.
 
-   In the following line replace %python% by `py -3` under Windows and `python3` under Linux.
+2. Clone repositories from GitHub. All currently supported subprojects are now in a single project.
 
-2. Clone repositories from GitHub
+- `git clone --recursive https://github.com/pymontecarlo/pymontecarlo-all.git`
 
-- `git clone https://github.com/openmicroanalysis/pyxray.git`
-- `git clone https://github.com/drix00/pycasinotools.git`
-- `git clone https://github.com/pymontecarlo/pymontecarlo.git`
-- `git clone https://github.com/pymontecarlo/pymontecarlo-casino2.git`
+  Note: To pull all repositories at once, use: `git submodule update --recursive --remote`
 
-3. Checkout *emas2017* branch
+3. Create a [virtual environment](https://packaging.python.org/installing/#creating-virtual-environments)
 
-- Go to pymontecarlo directory and run `git checkout emas2017`
-- Go to pymontecarlo-casino2 directory and run `git checkout emas2017` 
+- Under Windows: `py -3 -m venv env_pymontecarlo`
+- Under Linux: `python3 -m venv env_pymontecarlo`
 
-4. Using *pip* install the following dependencies
+4. Activate the environment. This is required everything you will want to run/work on pyMonteCarlo.
 
-- `%python% -m pip install --upgrade setuptools pip`
-- Go to pycasinotools directory and run `%python% -m pip install -e .`
-- Go to pyxray directory and run `%python% -m pip install -e .[build]`
-- Run `%python% -m pip install h5py==2.7.0rc2`
-- Go to pymontecarlo directory and run `%python% -m pip install -e .[develop,doc]`
+- Under Windows: `env_pymontecarlo\script\activate.bat`
+- Under Linux: `source env_pymontecarlo\bin\activate`
 
-5. Build pyxray SQL database
+   Now you can simply type `python` and it will automatically use proper interpreter. Typing `pip` will only install packaged inside the virtual environment. To deactivate the virtual environment, type `deactivate`
 
-- Go to pyxray directory and run `%python% setup.py build`
+5. Using *pip* install the following dependencies
 
-6. Make sure everything works by running the unit tests
+- `pip install --upgrade setuptools pip`
+- `pip install h5py==2.7.0rc2`
+- `pip install -e pymontecarlo-all/pyxray[build]`
+- `pip install -e pymontecarlo-all/pycasinotools`
+- `pip install -e pymontecarlo-all/pymontecarlo[develop]`
+- `pip install -e pymontecarlo-all/pymontecarlo-casino2[develop]`
 
-- Go to pymontecarlo directory and run `%python% setup.py nosetests`
+6. Build pyxray SQL database
 
-7. Configure for Casino 2
+- Go to pyxray directory (pymontecarlo-all/pyxray) and run `python setup.py build`
 
-- Download [Casino 2.5.0](https://www.dropbox.com/s/2acsajs12l8kyd5/CASINO_v2.5.0.0.zip?dl=0)
+7. Make sure everything works by running the unit tests
+
+- Go to pymontecarlo directory (pymontecarlo-all/pymontecarlo) and run `python setup.py nosetests`
+
+8. Configure for Casino 2
+
+- Download [Casino 2.4.8 + batch](https://www.dropbox.com/s/gm72m8g6ryxypjr/casino2_batch.zip?dl=0)
 - Unzip files
 
-8. Configure pymontecarlo
+9. Configure pymontecarlo
 
-- Run `%python% -m pymontecarlo --help`
+- Run `python -m pymontecarlo --help`
 - You should see the different options. For Casino 2 run
-- `%python% -m pymontecarlo config casino2 --executable %path to wincasion.exe%`
+- Under Windows: `python -m pymontecarlo config casino2 --executable %path to wincasion.exe%`
+- Under Linux: `python -m pymontecarlo config casino2 --executable /usr/bin/casino2`
 
-9. Run example in `pymontecarlo/doc/example.py`
+10. Run example in `pymontecarlo/doc/example.py`
 
