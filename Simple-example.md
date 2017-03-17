@@ -39,8 +39,8 @@
 
 8. Configure for Casino 2
 
-- Download [Casino 2.4.8 + batch](https://www.dropbox.com/s/gm72m8g6ryxypjr/casino2_batch.zip?dl=0)
-- Unzip files
+- Under Windows: Download [Casino 2.4.8 + batch](https://www.dropbox.com/s/gm72m8g6ryxypjr/casino2_batch.zip?dl=0) and unzip files
+- Under Linux (Debian): Download [Casino 2.4.8 + batch](https://www.dropbox.com/s/hdxn7pozqlc36od/casino2_2.4.8.-1_amd64.deb?dl=0) and `sudo dpkg -i %path to deb%`
 
 9. Configure pymontecarlo
 
