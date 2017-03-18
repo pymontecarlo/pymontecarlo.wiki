@@ -15,7 +15,7 @@
 
 4. Activate the environment. This is required everything you will want to run/work on pyMonteCarlo.
 
-- Under Windows: `env_pymontecarlo\script\activate.bat`
+- Under Windows: `env_pymontecarlo\Scripts\activate.bat`
 - Under Linux: `source env_pymontecarlo\bin\activate`
 
    Now you can simply type `python` and it will automatically use proper interpreter. Typing `pip` will only install packaged inside the virtual environment. To deactivate the virtual environment, type `deactivate`
