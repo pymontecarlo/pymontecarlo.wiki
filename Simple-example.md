@@ -44,7 +44,7 @@
 
 9. Configure pymontecarlo
 
-- Run `python -m pymontecarlo --help`
+- Run `python -m pymontecarlo --programs`
 - You should see the different options. For Casino 2 run
 - Under Windows: `python -m pymontecarlo config casino2 --executable %path to wincasion.exe%`
 - Under Linux: `python -m pymontecarlo config casino2 --executable /usr/bin/casino2`
