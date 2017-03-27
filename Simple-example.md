@@ -23,7 +23,6 @@
 5. Using *pip* install the following dependencies
 
 - `pip install --upgrade setuptools pip`
-- `pip install h5py==2.7.0rc2`
 - `pip install -e pymontecarlo-all/pyxray[build]`
 - `pip install -e pymontecarlo-all/pycasinotools`
 - `pip install -e pymontecarlo-all/pymontecarlo[develop]`
